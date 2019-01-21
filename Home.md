@@ -31,7 +31,7 @@ MetaPlastHunter rc relies on a number of python and few non-python dependencies,
 [pysam](https://pysam.readthedocs.io/en/latest/)
 
 
-#### binaries 
+#### binaries: 
 
 
 [bbtools](https://jgi.doe.gov/data-and-tools/bbtools/)
