@@ -20,7 +20,6 @@ Michał Karlicki
 
 MetaPlastHunter rc relies on a number of python and few non-python dependencies, all of which must be installed to run :
 
-
 #### python:
 
 [networkx](https://networkx.github.io)
@@ -37,7 +36,15 @@ MetaPlastHunter rc relies on a number of python and few non-python dependencies,
 
 [bbtools](https://jgi.doe.gov/data-and-tools/bbtools/)
 
+
+To install MetaPlastHunter downloaded from github:
+
+`git clone https://github.com/mkarlik93/MetaPlastHunter.git`
+`cd MetaPlastHunter`
+`python setup.py install`
+
+Before use make sure that you filled provided settings file
+
 ### Citing MetaPlastHunter 
 
  
-
