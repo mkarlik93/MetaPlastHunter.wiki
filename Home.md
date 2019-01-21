@@ -40,7 +40,9 @@ MetaPlastHunter rc relies on a number of python and few non-python dependencies,
 To install MetaPlastHunter downloaded from github:
 
 `git clone https://github.com/mkarlik93/MetaPlastHunter.git`
+
 `cd MetaPlastHunter`
+
 `python setup.py install`
 
 Before use make sure that you filled provided settings file
