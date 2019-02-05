@@ -1,6 +1,7 @@
 # Welcome to the MetaPlastHunter wiki!
 
-Michał Karlicki 
+
+![](https://github.com/mkarlik93/images/blob/master/commoda.png)
 
 
 ### What is MetaPlastHunter rc? 
@@ -49,4 +50,4 @@ Before use make sure that you filled provided settings file
 
 ### Citing MetaPlastHunter 
 
- 
+Michał Karlicki & Anna Karnkowska
