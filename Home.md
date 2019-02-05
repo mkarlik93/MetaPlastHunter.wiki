@@ -1,7 +1,7 @@
 # Welcome to the MetaPlastHunter wiki!
 
 
-![](https://github.com/mkarlik93/images/blob/master/commoda.png)
+![](https://github.com/mkarlik93/images/blob/master/commoda.png =250x250)
 
 
 ### What is MetaPlastHunter rc? 
