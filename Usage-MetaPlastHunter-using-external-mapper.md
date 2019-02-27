@@ -1,9 +1,5 @@
-#### Classic pipeline (all in)
 
-
-
-
-#### External mapper (Starting from SAM file)
+### External mapper (Starting from SAM file)
 
 
 MetaPlastHunter also supports usage of external mapper such as [bowtie2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3322381/), [minimap2](https://github.com/lh3/minimap2). Please note that MetaPlastHunter strongly relies on absolute coverage calculation (absolute completeness) which is calculated after ribosomal operon filtration. So do prefiltration is mandatory.  Please follow presented protocol:
@@ -37,18 +33,21 @@ For example using bowtie2:
 
 First of all you have to build a db (you can use our prebuilded database available on figshare)
 ```bash
-bowtie2-build ...
+
+bowtie2-build plastid_database.fa plast_db
 
 ```
 Then use bowtie2
 
+```bash
+
+bowtie2 -x plast_db -1 example_reads_1.fq  -2 example_reads_2.fq -S file.sam 
+
+```
 
 
 
-
-
-
-3. Use MetaPlastHunter
+3. **Use MetaPlastHunter** -> Please remember to use flag "-A" or "--sam_assign"
 
 ```bash
 
