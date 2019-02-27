@@ -1,6 +1,3 @@
-### Installation
-
-
 #### Necessary dependencies:
 
 ##### Python 2.7
@@ -14,7 +11,7 @@
 [pysam](https://pysam.readthedocs.io/en/latest/)
 
 
-#### Binaries
+##### Binaries
 
 [bbtools](https://jgi.doe.gov/data-and-tools/bbtools/) that contains bbduk, bbmap, pileup, randomreads programs
 
