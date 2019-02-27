@@ -1,4 +1,3 @@
-# Welcome to the MetaPlastHunter wiki!
 
 <img src="https://github.com/mkarlik93/images/blob/master/commoda.png" width="25%" height="25%">
 
@@ -15,4 +14,4 @@
 
 ### Citing MetaPlastHunter 
 
-Michał Karlicki & Anna Karnkowska
+Michał Karlicki & Anna Karnkowska, 2019
